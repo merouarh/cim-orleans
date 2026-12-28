@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://merouarh.github.io/cim-orleans/sitemap.xml

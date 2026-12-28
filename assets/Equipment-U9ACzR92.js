@@ -1,0 +1,1 @@
+import{n,t}from"./Technology-BrFDaggX.js";import{t as e}from"./Excellence-BDt_gO99.js";import{m as r}from"./useCopy-OaUEmccM.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(n,{page:!0}),i.jsx(t,{}),i.jsx(e,{})]})}export{a as default};
