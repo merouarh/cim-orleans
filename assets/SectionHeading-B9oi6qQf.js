@@ -1,0 +1,1 @@
+import{f as e}from"./useCopy--5_uZ7Rm.js";var t=e();function n({title:e,lead:n,as:r=`h2`,id:i}){return t.jsxs(`header`,{className:`heading${r===`h1`?` heading--page`:``}`,children:[t.jsx(r,{id:i,children:e}),n&&t.jsx(`p`,{className:`heading__lead`,children:n})]})}export{n as t};
