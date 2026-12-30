@@ -1,1 +1,0 @@
-import{n,t}from"./WhyChooseUs-85YpveRG.js";import{t as e}from"./OpeningHours-BiGsoLWc.js";import{m as r}from"./useCopy-OaUEmccM.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(n,{page:!0}),i.jsx(e,{}),i.jsx(t,{})]})}export{a as default};

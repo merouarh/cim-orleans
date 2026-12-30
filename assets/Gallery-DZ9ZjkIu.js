@@ -1,0 +1,1 @@
+import{t}from"./Gallery--Wa3rXmb.js";import{m as e}from"./useCopy-CIdTL_MO.js";var n=e();function r(){return n.jsx(t,{page:!0})}export{r as default};
