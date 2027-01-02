@@ -1,1 +1,0 @@
-import{t}from"./Gallery-B-htyvTy.js";import{m as e}from"./useCopy-BxpeRcw7.js";var n=e();function r(){return n.jsx(t,{page:!0})}export{r as default};

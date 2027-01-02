@@ -1,0 +1,1 @@
+import{t}from"./Location-LYGWLM3j.js";import{t as e}from"./OpeningHours-CutSGcL5.js";import{t as n}from"./VideoGuide-Dax4Boik.js";import{m as r}from"./useCopy-BG6tkP_K.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(n,{page:!0}),i.jsx(t,{}),i.jsx(e,{})]})}export{a as default};

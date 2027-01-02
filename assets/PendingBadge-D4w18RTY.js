@@ -1,0 +1,1 @@
+import{m as e,t}from"./useCopy-BG6tkP_K.js";var n=e();function r(){let{copy:e}=t();return n.jsx(`span`,{className:`pending`,children:e.common.pending})}export{r as t};

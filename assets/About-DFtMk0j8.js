@@ -1,0 +1,1 @@
+import{i,n,t}from"./Mission-DHrAbV7r.js";import{n as r,t as e}from"./WhyChooseUs-DshOnHyL.js";import{t as a}from"./Excellence-Bmhn_ago.js";import{m as o}from"./useCopy-BG6tkP_K.js";var s=o();function c(){return s.jsxs(s.Fragment,{children:[s.jsx(i,{page:!0}),s.jsx(t,{}),s.jsx(e,{}),s.jsx(r,{}),s.jsx(a,{}),s.jsx(n,{})]})}export{c as default};

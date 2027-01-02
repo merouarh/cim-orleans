@@ -1,6 +1,6 @@
 {
-  "name": "Orléans Imaging",
-  "short_name": "Orléans Imaging",
+  "name": "Centre d'Imagerie Médicale Orléans",
+  "short_name": "CIM Orléans",
   "start_url": "./",
   "display": "browser",
   "background_color": "#ffffff",
