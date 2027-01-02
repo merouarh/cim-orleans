@@ -23,12 +23,19 @@
         root.dataset.theme = theme;
 
         // Header logo loop (see Logo.css). CSS runs it; this only waits for its image.
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          var load = function (done) {
+        var still = matchMedia('(prefers-reduced-motion: reduce)');
+        var start = function () {
+          // An image that fails is asked for again, or the logo would stay still until a reload.
+          var load = function (done, tries) {
             var pieces = new Image();
             var wanted = root.dataset.theme;
             pieces.onload = function () {
               if (root.dataset.theme === wanted) done();
+            };
+            pieces.onerror = function () {
+              setTimeout(function () {
+                if (root.dataset.theme === wanted) load(done, (tries || 0) + 1);
+              }, Math.min(1000 * Math.pow(2, tries || 0), 30000));
             };
             pieces.src = '/cim-orleans/brand/logo-pieces-' + wanted + '.webp';
           };
@@ -60,7 +67,14 @@
             delete root.dataset.logo;
             load(join);
           }).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-        }
+        };
+        if (!still.matches) start();
+        // The visitor allows motion again while the page is open.
+        else
+          still.addEventListener('change', function () {
+            if (!still.matches && start) start();
+            start = null;
+          });
       })();
     </script>
     <link rel="icon" href="/cim-orleans/favicon.ico" sizes="32x32" />
