@@ -1,1 +1,0 @@
-import{n,t}from"./WhyChooseUs-cqVt_GfG.js";import{t as e}from"./OpeningHours-SPojPbmh.js";import{m as r}from"./useCopy-CIdTL_MO.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(n,{page:!0}),i.jsx(e,{}),i.jsx(t,{})]})}export{a as default};

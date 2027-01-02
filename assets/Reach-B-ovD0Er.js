@@ -1,1 +1,0 @@
-import{t}from"./Location-BnCMLKrK.js";import{t as e}from"./OpeningHours-SPojPbmh.js";import{t as n}from"./VideoGuide-DRYPjX9-.js";import{m as r}from"./useCopy-CIdTL_MO.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(n,{page:!0}),i.jsx(t,{}),i.jsx(e,{})]})}export{a as default};
