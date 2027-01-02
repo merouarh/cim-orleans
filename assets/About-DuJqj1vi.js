@@ -1,0 +1,1 @@
+import{r,t}from"./Certifications-CbU3xY3E.js";import{n,t as e}from"./WhyChooseUs-paSpyrIV.js";import{t as i}from"./Excellence-CIBLM30z.js";import{m as a}from"./useCopy-BxpeRcw7.js";var o=a();function s(){return o.jsxs(o.Fragment,{children:[o.jsx(r,{page:!0}),o.jsx(e,{}),o.jsx(n,{}),o.jsx(i,{}),o.jsx(t,{})]})}export{s as default};

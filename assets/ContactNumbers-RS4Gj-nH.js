@@ -1,0 +1,1 @@
+import{i,n,t}from"./WhatsAppLink-6XaxVIKu.js";import{m as r}from"./useCopy-BxpeRcw7.js";var e=r();function a(){return e.jsxs(e.Fragment,{children:[i.phones.map(i=>e.jsx(n,{phone:i,icon:!0},i.tel)),e.jsx(t,{})]})}export{a as t};

@@ -1,1 +1,0 @@
-import{t}from"./Gallery-X-rfGsgt.js";import{m as e}from"./useCopy-C9AGhAzb.js";var n=e();function r(){return n.jsx(t,{page:!0})}export{r as default};
